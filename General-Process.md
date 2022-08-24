@@ -6,7 +6,8 @@ Here's a brief outline of the general processes I would recommend for upgrading 
 3. **Clean up Site After Split**: Remove Archived/unpublished pages, page types, content, etc.  Anything that won't be converted.
 4. **Run Configurations**: Get the Template, Sections, and Widget Configurations
 5. **Go through Widget Configurations**: Determine which should be converted, which can be combined, which are used so little that they are not needed.
-6. **Go through Template Configurations**: Determine which should be converted, which can be combined, which are not needed.
-7. **Go through Section Configurations**: Determine which sections should be converted, handle any migration steps.
+6. **Go through Section Configurations**: Determine which sections should be converted, handle any migration steps.
+7. **Go through Template Configurations**: Determine which should be converted, which can be combined, which are not needed.
+
 
 --More to come--
