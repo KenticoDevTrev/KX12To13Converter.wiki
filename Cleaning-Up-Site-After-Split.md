@@ -1,4 +1,3 @@
-# Cleaning up Site (After Split)
 Once you are ready to start the upgrade and have cloned your database/site, you can start doing additional clean up operations.
 
 ## Disable Versioning / Workflow
