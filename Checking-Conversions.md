@@ -3,7 +3,7 @@ Once a conversion is ran, it's important to check the conversions for any errors
 ## Notes Error Types
 You can use the Notes "Contains" to help find errors.  Below are the note types that you may want to search for and check.
 
-**Missing Items**:  These indicate the Template is missing all together (shouldn't find this unless database is bad), or if the Inline Widget is not found (possibly a widget that was added to a page but then the widget was removed).
+**Missing Items**:  These indicate the Template is missing all together, or if the Inline Widget is not found (possibly a widget that was added to a page but then the widget was removed).
 * TemplateNotFound
 * InlineWidgetNameNotFound
 
@@ -19,6 +19,6 @@ You can use the Notes "Contains" to help find errors.  Below are the note types 
 * OrphanedSectionWebpart
 
 ## Tips
-I would check "Conversion Successful: False" and make sure all the items failed either because the Template was ignored, there may be many of these.
+I would check `Conversion Successful - No` along with `Notes - Does not contain - SkippedConfigurationTemplate` to see items that did not convert for some reason except for specifically skipped templates.
 
-Then check to see if the notes indicate any missing configuration for inline widgets / widgets.
+Also check for any `Conversion Successful: Yes` that contain notes (try `Notes - Contains - Orphaned` to see orphaned zones and make sure they are valid orphans, and `Notes - Contains - Skipped` which can indicate a missing section / webpart zone / widget in configuration).
