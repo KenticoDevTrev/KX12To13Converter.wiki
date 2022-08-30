@@ -8,15 +8,13 @@ You can use the Notes "Contains" to help find errors.  Below are the note types 
 * InlineWidgetNameNotFound
 
 ** Skipped or Ignored**: These indicate that the Configuration was either not present or set to "Ignored".  The IgnoredTemplate will result in a Conversion Successful = false.
-* IgnoredTemplate
 * SkippedConfigurationTemplate
 * SkippedConfigurationWebpartZone
 * SkippedConfigurationSection
 * SkippedConfigurationWidget
 
-** Orphaned Zones/Sections**: If a widget zone, editable text/image, or section was added to a page, but then it's parent removed, the data may still reside on the page.  These indicate it found orphaned sections, check to make sure they are really orphaned or if perhaps you're missing some section configurations.
-* OrphanedWebpartZone
-* OrphanedSectionWebpart
+** Orphaned Zones**: If a widget zone, editable text/image, or section was added to a page, but then it's parent removed, the data may still reside on the page.  These indicate it found orphaned sections, check to make sure they are really orphaned or if perhaps you're missing some section configurations.
+* OrphanedWebpartZone / OrphanedWebpartZones
 
 ## Tips
 I would check `Conversion Successful - No` along with `Notes - Does not contain - SkippedConfigurationTemplate` to see items that did not convert for some reason except for specifically skipped templates.
