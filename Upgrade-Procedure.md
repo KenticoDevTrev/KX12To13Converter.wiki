@@ -25,9 +25,10 @@ Likewise, after upgrade, it's best to also start with a fresh Kentico 13 install
 ## Hotfix
 1. Register your Kentico 13 Installation Manager to the new Base 13 Solution that you just ran.
 1. Run the Hotfix on it and hotfix to either the latest version (if using the HBS KX13 Baseline, may want to hotfix to it's latest hotfix version, then once set up hotfix the entire solution again).  Be sure to backup site and database during this.
+1. Rebuild your Web Application
 1. Run the admin once more.
 
 ## Start Refactoring / Adding your MVC Solution
-At this point, you have a base Kentico Xperience 13 Admin WebApp, and you can start slowly adding in your customizations, making sure they are compatible as you go.
+At this point, you have a base Kentico Xperience 13 Admin WebApp, and you can start slowly adding in your customization, making sure they are compatible as you go.
 
 You should use the base MVC Site, or the Baseline, and start building your site.
