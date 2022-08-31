@@ -10,3 +10,6 @@ Introduction
   * [Go through Template Configuration](https://github.com/KenticoDevTrev/KX12To13Converter/wiki/Go-through-Template-Configuration)
   * [Checking Conversions](https://github.com/KenticoDevTrev/KX12To13Converter/wiki/Checking-Conversions)
   * [Converting Page Types](https://github.com/KenticoDevTrev/KX12To13Converter/wiki/Converting-Page-Types)
+  * [Converting Forms](https://github.com/KenticoDevTrev/KX12To13Converter/wiki/Converting-Forms)
+  * [Final Database operations](https://github.com/KenticoDevTrev/KX12To13Converter/wiki/Final-Database-Operations)
+  * [Upgrade Procedure](https://github.com/KenticoDevTrev/KX12To13Converter/wiki/Upgrade-Procedure)
