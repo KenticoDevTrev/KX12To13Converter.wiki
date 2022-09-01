@@ -14,6 +14,9 @@ Likewise, after upgrade, it's best to also start with a fresh Kentico 13 install
 1. Register your site (pointing to the Base Kentico Solution)
 1. Upgrade the site to Version 13 (back up site and database)
 
+## Re-run SQL Scripts
+It may be possible that some of the SQL scripts do not fully run during the upgrade, even if it says 100%.  This happened to one of my instances.  So you can download the [12 to 13 upgrade](https://download.kentico.com/CMSUpgrades/Upgrade/Upgrade_12_0_13_0.exe), run it on your computer, then go to the installed directory and find the Sql script (ex `C:\Program Files (x86)\Kentico\13.0\Upgrade120_130\SQL\upgrade.sql`) and run that on your database.
+
 ## Run for first Time with Base Kentico Xperience 13
 1. Use the Kentico 13 Installer to install a Kentico Xperience 13 Solution (no database needed this time)
 1. Copy your connection string and CMSHashSalt over to this new Base Kentico Xperience 13 Solution
