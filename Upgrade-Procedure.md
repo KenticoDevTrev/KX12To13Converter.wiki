@@ -22,6 +22,7 @@ The KX12 to 13 Converter tools handles most conflicts that can occur with the up
 1. **Set the Compliation Debug = true so there are no request timeouts during first-run upgrade operations**
 1. Point your IIS to the new base solution
 1. Run the site (this may take a while).  The operation must run fully, if it doesn't then you may end up with a botched upgrade and need to roll back.
+1. Run the Macro signature resign, then System -> Clear cache / restart application.
 
 ## Check Database for Missing Items
 The upgrade tool catches a lot, but it doesn't catch EVERYTHING.  There are often missing constraints, indexes, form definitions, etc.  It's important to clean these up using the [Post Operation Check Scripts](https://github.com/KenticoDevTrev/KX12To13Converter/tree/master/PostUpgradeSQLScripts) before proceeding.
@@ -34,6 +35,7 @@ The upgrade tool catches a lot, but it doesn't catch EVERYTHING.  There are ofte
 1. [View Check](https://github.com/KenticoDevTrev/KX12To13Converter/blob/master/PostUpgradeSQLScripts/POST-2-ViewChecks.sql): This checks for any Views that are either missing, different, or added.  You may want to consider cleaning up anything no longer needed.
 1. [Stored Procedure/Function Check](https://github.com/KenticoDevTrev/KX12To13Converter/blob/master/PostUpgradeSQLScripts/POST-3-StoredProcFunctionsCheck.sql): This checks for any functions / procs, often you get some 'false positives' in this due to spacing, but best to update to make sure.
 1. [Classes and Forms](https://github.com/KenticoDevTrev/KX12To13Converter/blob/master/PostUpgradeSQLScripts/POST-4-ClassesAndForms.sql): This one is important, if any base Kentico class (except maybe CMS.User / CMS.UserSetting) has different schema, or outdated Alternative Forms, it can cause issues in your UI.  Run this, and use a comparison tool to see what changes are found and update.
+1. Once finished, Run the Macro signature resign, then System -> Clear cache / restart application.
 
 Once these are complete, your database should be ready to hotfix.
 
