@@ -18,6 +18,7 @@ The KX12 to 13 Converter tools handles most conflicts that can occur with the up
 **(BACKUP)**
 1. Use the Kentico 13 Installer to install a Kentico Xperience 13 Solution (may want to install a database as well for post-upgrade steps)
 1. Copy your connection string and CMSHashSalt over to this new Base Kentico Xperience 13 Solution
+1. Make sure that the IIS app pool has permission on the files of the new install (so it can read the upgrade zip)
 1. **Set the SQL Connection timeout to a very high number (60000) so no sql timeouts during first-run upgrade operations**
 1. **Set the Compliation Debug = true so there are no request timeouts during first-run upgrade operations**
 1. Point your IIS to the new base solution
