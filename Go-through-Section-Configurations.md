@@ -1,4 +1,4 @@
-Once you have the Section Configuration built, you'll have to determine the conversion.
+Once you have the Section Configuration (KX12 To 13 Converter -> Page Converter -> 2 - Section Configuration) built, you'll have to determine the conversion.
 
 ## Determine Usage
 You can use the below SQL statement to see where this layout widget is all used.  If it's only used on one or two pages, may be worthwhile to update those pages (both on your clone and on the current site) to use a different layout tool.
