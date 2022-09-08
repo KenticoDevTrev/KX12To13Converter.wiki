@@ -1,4 +1,4 @@
-After you've ran the Widget Configuration builder, here's some things to consider as you comb through it.
+After you've ran the Widget Configuration builder (KX12 To 13 Converter -> Page Converter -> 3 - Widget Configuration), here's some things to consider as you comb through it.
 
 ## Review Widget Usage
 Take a look at each widget and see where it's actually used and how much it's used.  Use the below SQL script to view what pages are actually using the widget, if only 1 page uses it or a limited # use it, it may be worthwhile to consider if this can be handled differently (hard coded, make a template, or combine with a different widget)
