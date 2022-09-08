@@ -1,4 +1,4 @@
-When converting templates, you'll want each template to resolve to some new page builder template in almost all cases, except when the page itself isn't needed.
+When converting templates (KX12 To 13 Converter -> Page Converter -> 1 - Template Conversion), you'll want each template to resolve to some new page builder template in almost all cases, except when the page itself isn't needed.
 
 ## Analyze Template Usage
 Use the below SQL to see what pages are using the given template:
