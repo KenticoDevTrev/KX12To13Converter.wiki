@@ -2,6 +2,7 @@ Introduction
 * Tips & Tricks
    * [Take Notes and Backup!](https://github.com/KenticoDevTrev/KX12To13Converter/wiki/Take-Notes-and-Backup!)
    * [Performance Issues with Large Sites](https://github.com/KenticoDevTrev/KX12To13Converter/wiki/Performance-Issues-with-Large-Sites)
+   * [Widget Property Translation Sample](https://github.com/KenticoDevTrev/KX12To13Converter/wiki/Widget-Property-Translation-Sample-Method)
 * [General Processes](https://github.com/KenticoDevTrev/KX12To13Converter/wiki/General-Process)
   * [Cleaning up Site Prior to Split](https://github.com/KenticoDevTrev/KX12To13Converter/wiki/Cleaning-up-Site-Prior-to-Split)
   * [Cleaning up Site After Split (Workflow/Page Types)](https://github.com/KenticoDevTrev/KX12To13Converter/wiki/Cleaning-Up-Site-After-Split)
