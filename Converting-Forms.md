@@ -9,6 +9,7 @@ There is also a bug where it seems to be adding a new line character and carriag
 
 To fix, run the following SQL script after conversion:
 
+```sql
 update CMS_CLass set ClassFormDefinition = 
 REPLACE(
 REPLACE(
@@ -36,3 +37,4 @@ Replace(ClassFormDefinition, '<componentidentifier>CheckBoxComponent', '<compone
 '<componentidentifier>USPhoneComponent','<componentidentifier>Kentico.USPhone'),
 CHAR(13)+char(10)+'</componentidentifier>', '</componentidentifier>')
 where ClassName like '%BizForm.%'
+```
