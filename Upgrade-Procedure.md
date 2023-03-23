@@ -28,7 +28,7 @@ The KX12 to 13 Converter tools handles most conflicts that can occur with the up
 ## Check Database for Missing Items
 The upgrade tool catches a lot, but it doesn't catch EVERYTHING.  There are often missing constraints, indexes, form definitions, etc.  It's important to clean these up using the [Post Operation Check Scripts](https://github.com/KenticoDevTrev/KX12To13Converter/tree/master/PostUpgradeSQLScripts) before proceeding.
 
-1. Add a fresh Kentico 13.0.0 database on the same server as your upgraded solution (this will be used as the comparison)
+1. Add a fresh Kentico 13.0.0 database on the same server as your upgraded solution (this will be used as the comparison), **IT MUST BE THE SAME SQL COLLATION AS YOUR UPGRADED DATABASE**
 1. Create a separate SQL script to store all the operations you perform in case you need to re-perform them.
 1. Run any custom indexes/constraints from `Possibly Disable Custom Indexes / Views`
 1. [Check Tables](https://github.com/KenticoDevTrev/KX12To13Converter/blob/master/PostUpgradeSQLScripts/POST-0-Table-ColumnChecks.sql): This script will help you identify an table inconsistencies with table column definitions (keep in mind "size" for nvarchar is 2 per character, so size 100 = nvarchar(50)).  
