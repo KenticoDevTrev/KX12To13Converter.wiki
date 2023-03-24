@@ -13,4 +13,5 @@ Introduction
   * [Converting Page Types](https://github.com/KenticoDevTrev/KX12To13Converter/wiki/Converting-Page-Types)
   * [Converting Forms](https://github.com/KenticoDevTrev/KX12To13Converter/wiki/Converting-Forms)
   * [Final Database operations](https://github.com/KenticoDevTrev/KX12To13Converter/wiki/Final-Database-Operations)
+  * [Preserving Navigation Redirects](https://github.com/KenticoDevTrev/KX12To13Converter/wiki/Preserving-Navigation-Redirects)
   * [Upgrade Procedure](https://github.com/KenticoDevTrev/KX12To13Converter/wiki/Upgrade-Procedure)
