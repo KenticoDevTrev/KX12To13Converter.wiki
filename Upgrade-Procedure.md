@@ -16,7 +16,7 @@ The KX12 to 13 Converter tools handles most conflicts that can occur with the up
 
 ## Run for first Time with Base Kentico Xperience 13
 **(BACKUP)**
-1. Use the Kentico 13 Installer to install a Kentico Xperience 13 Solution (may want to install a database **WITH THE SAME SQL COLLATION AS YOUR UPGRADED DATABASE** as well for post-upgrade steps)
+1. Use the Kentico 13 Installer to install a Kentico Xperience 13 Solution (may want to install a database **WITH THE SAME SQL COLLATION AS YOUR UPGRADED DATABASE** if you plan on comparing strings between upgraded and old database for comparison.  My Upgrade scripts adjust for collation manually but it's a pain if you do anything cutsom.)
 1. Copy your connection string and CMSHashSalt over to this new Base Kentico Xperience 13 Solution
 1. Make sure that the IIS app pool has permission on the files of the new install (so it can read the upgrade zip)
 1. **Set the SQL Connection timeout to a very high number (60000) so no sql timeouts during first-run upgrade operations**
@@ -28,7 +28,7 @@ The KX12 to 13 Converter tools handles most conflicts that can occur with the up
 ## Check Database for Missing Items
 The upgrade tool catches a lot, but it doesn't catch EVERYTHING.  There are often missing constraints, indexes, form definitions, etc.  It's important to clean these up using the [Post Operation Check Scripts](https://github.com/KenticoDevTrev/KX12To13Converter/tree/master/PostUpgradeSQLScripts) before proceeding.
 
-1. Add a fresh Kentico 13.0.0 database on the same server as your upgraded solution (this will be used as the comparison), **IT MUST BE THE SAME SQL COLLATION AS YOUR UPGRADED DATABASE**
+1. Add a fresh Kentico 13.0.0 database on the same server as your upgraded solution (this will be used as the comparison)
 1. Create a separate SQL script to store all the operations you perform in case you need to re-perform them.
 1. Run any custom indexes/constraints from `Possibly Disable Custom Indexes / Views`
 1. [Check Tables](https://github.com/KenticoDevTrev/KX12To13Converter/blob/master/PostUpgradeSQLScripts/POST-0-Table-ColumnChecks.sql): This script will help you identify an table inconsistencies with table column definitions (keep in mind "size" for nvarchar is 2 per character, so size 100 = nvarchar(50)).  
