@@ -39,7 +39,7 @@ from
               NodeAliasPath, 
               NodeCustomData, 
               case when len(DocumentMenuRedirectUrl) > 0 
-              and CHARINDEX(DocumentMenuRedirectUrl, '~') = 0 then RIGHT(
+              and CHARINDEX('~', DocumentMenuRedirectUrl) = 1 then RIGHT(
                 DocumentMenuRedirectUrl, 
                 len(DocumentMenuRedirectUrl)-1
               ) else DocumentMenuRedirectUrl end as DocumentMenuRedirectUrl, 
