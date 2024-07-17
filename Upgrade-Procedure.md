@@ -21,6 +21,7 @@ The KX12 to 13 Converter tools handles most conflicts that can occur with the up
 1. Make sure that the IIS app pool has permission on the files of the new install (so it can read the upgrade zip)
 1. **Set the SQL Connection timeout to a very high number (60000) so no sql timeouts during first-run upgrade operations**
 1. **Set the Compliation Debug = true so there are no request timeouts during first-run upgrade operations**
+1. There is a file in the upgrade C:\Program Files (x86)\Kentico\13.0\Upgrade120_130\CMS\CMS\CMSSiteUtils\Import\Upgrade_120_130.zip and copy it to the CMSSiteUtils\Import folder of the fresh copy
 1. Point your IIS to the new base solution
 1. Run the site (this may take a while).  The operation must run fully, if it doesn't then you may end up with a botched upgrade and need to roll back.
 1. Run the Macro signature resign, then System -> Clear cache / restart application.
